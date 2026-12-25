@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Madhan Raj K — B.E. · AI/ML Developer. I develop AI agents that retrieve information from documents and APIs. My focus is on evaluating how accurately their answers reflect the sources they use.">
+  <title>Madhan Raj K — B.E. · AI/ML Developer</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="content.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <rect x="2" y="2" width="20" height="20" rx="3"/>
+      <path d="M7 10v7m0-10v.2M11 10v7m0-4a3 3 0 0 1 6 0v4" stroke-width="2.2"/>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path d="M9 22v-3c-3.9 1.2-4.5-1.6-4.5-1.6-.5-1.2-1.4-1.7-1.4-1.7M15 22v-3.8c0-1.1-.3-1.9-.9-2.4 3.2-.4 6.5-1.5 6.5-7 0-1.3-.5-2.6-1.5-3.5.2-.6.5-1.9-.2-3.5 0 0-1.2-.4-3.9 1.3a14 14 0 0 0-6 0C6.3 1.4 5.1 1.8 5.1 1.8c-.7 1.6-.4 2.9-.2 3.5a5 5 0 0 0-1.5 3.5c0 5.5 3.3 6.6 6.5 7-.6.5-.9 1.3-.9 2.4v1"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap masthead">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 36 24" class="icon" aria-hidden="true"><path d="m10 5-8 7 8 7M26 5l8 7-8 7M21 1l-6 22"/></svg>
+      <span data-initials>MRK</span>
+    </a>
+    <nav aria-label="Page sections">
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="replay" type="button" title="Replay intro" aria-label="Replay intro" hidden>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 1.5 7"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main">
+    <section class="hero" aria-label="Introduction">
+      <h1 class="title">
+        <svg viewBox="28 -862 3155 882" preserveAspectRatio="none" aria-hidden="true">
+          <text id="first" font-size="1000" textLength="3207" lengthAdjust="spacingAndGlyphs">MADHAN</text>
+        </svg>
+        <svg viewBox="28 -862 2123 882" preserveAspectRatio="none" aria-hidden="true">
+          <text id="last" font-size="1000" textLength="2135" lengthAdjust="spacingAndGlyphs">RAJ K</text>
+        </svg>
+        <span class="sr" data-name>Madhan Raj K</span>
+      </h1>
+      <img class="portrait" src="madhan.webp" width="848" height="1216" fetchpriority="high" alt="Madhan Raj K">
+      <div class="intro">
+        <p class="reveal hello">Hi, I'm <span data-name>Madhan Raj K</span></p>
+        <p class="role"><span class="reveal name">B.E. · AI/ML</span>
+          <span class="reveal name">Developer</span></p>
+        <p class="bio"></p>
+        <div class="hero-links reveal">
+          <a data-url="github" href="https://github.com/Madhan-raj-k"><svg class="icon" aria-hidden="true"><use href="#github"/></svg> GitHub</a>
+          <a data-url="linkedin" href="https://www.linkedin.com/in/madhan-raj-k-995211384/"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg> LinkedIn</a>
+        </div>
+      </div>
+      <div class="profile" aria-hidden="true">
+        <svg class="seal" viewBox="0 0 160 160" aria-hidden="true">
+          <defs><path id="ring" d="M80 80m-64 0a64 64 0 1 1 128 0a64 64 0 1 1-128 0"/></defs>
+          <text class="ring" textLength="402"><textPath href="#ring" textLength="402">B.E. • AI/ML • SOFTWARE DEVELOPER • </textPath></text>
+          <text class="initials" data-initials x="80" y="103" text-anchor="middle">MRK</text>
+        </svg>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills &amp; Expertise</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>
+            <svg class="icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="4" width="28" height="24" rx="3"/><path d="m8 11 5 5-5 5m9 0h7"/></svg>
+            Core Programming
+          </h3>
+          <ul class="skills" id="core"></ul>
+        </article>
+        <article class="card">
+          <h3>
+            <svg class="icon" viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M16 7a5 5 0 0 0-10 0v1a6 6 0 0 0-3 9 6 6 0 0 0 3 9 5.3 5.3 0 0 0 10-2zM16 11h6l3-4m-9 14h6l3 4m-9-9h10M6 8q5 0 5 5m-8 4q3-2 5 0m3 3q-5 1-5 6"/>
+              <circle cx="26" cy="5" r="2.5"/><circle cx="28" cy="16" r="2.5"/><circle cx="26" cy="27" r="2.5"/>
+            </svg>
+            AI &amp; ML
+          </h3>
+          <ul class="skills" id="ai"></ul>
+        </article>
+        <article class="card">
+          <h3>
+            <svg class="icon" viewBox="0 0 32 32" aria-hidden="true">
+              <rect x="6" y="6" width="20" height="20" rx="3"/><rect x="11" y="11" width="10" height="10" rx="1"/>
+              <path d="M10 2v4m6-4v4m6-4v4M10 26v4m6-4v4m6-4v4M2 10h4m-4 6h4m-4 6h4m20-12h4m-4 6h4m-4 6h4"/>
+            </svg>
+            Supporting Skills
+          </h3>
+          <ul class="skills" id="supporting"></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div id="project-list"></div>
+    </section>
+
+    <section id="contact" class="section">
+      <div>
+        <h2>Let's Collaborate</h2>
+        <h3>Have an idea?</h3>
+        <p>Tell me about the software or AI agent you want to build.</p>
+      </div>
+      <div>
+        <address>
+          <div>
+            <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>
+            <div><strong>Email</strong><a data-url="email" id="email" href="mailto:madhan.raj.work@gmail.com">madhan.raj.work@gmail.com</a></div>
+          </div>
+        </address>
+        <a class="contact-button" data-url="email" href="mailto:madhan.raj.work@gmail.com">
+          Email me <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© <span data-name>Madhan Raj K</span></span>
+    <nav aria-label="Social links">
+      <a data-url="github" href="https://github.com/Madhan-raj-k"><svg class="icon" aria-hidden="true"><use href="#github"/></svg> GitHub</a>
+      <a data-url="linkedin" href="https://www.linkedin.com/in/madhan-raj-k-995211384/"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg> LinkedIn</a>
+      <a data-url="email" href="mailto:madhan.raj.work@gmail.com"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg> Email</a>
+    </nav>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
